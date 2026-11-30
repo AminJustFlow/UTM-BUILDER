@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import crypto from "node:crypto";
-import { formatUserEnteredUtmValue, formatUtmValue, normalizeUtmComparable } from "./utm-value-format.js";
+import { correctedFlyerValue, formatUserEnteredUtmValue, formatUtmValue, normalizeUtmComparable } from "./utm-value-format.js";
 
 const UTM_FIELDS = ["campaign", "source", "medium", "term", "content"];
 const DEFAULT_SUGGESTION_LIMIT = 8;
@@ -886,7 +886,8 @@ export class UtmIntelligenceService {
 
   displayValue(field, value, client = null) {
     const normalized = normalizeOptional(value);
-    return this.configuredValues.get(`${normalizeOptional(client)}:${field}`)?.get(normalized)
+    return correctedFlyerValue(field, value)
+      ?? this.configuredValues.get(`${normalizeOptional(client)}:${field}`)?.get(normalized)
       ?? this.data.approvedValueOverrides?.get(`${normalizeOptional(client)}:${field}`)?.get(normalized)
       ?? this.data.displayValueLookup?.get(`${field}:${normalized}`)
       ?? formatUtmValue(value);
@@ -904,6 +905,8 @@ export class UtmIntelligenceService {
   }
 
   canonicalConfiguredValue(field, value, client = null) {
+    const corrected = correctedFlyerValue(field, value);
+    if (corrected) return corrected;
     const normalizedClient = normalizeOptional(client);
     const normalized = normalizeOptional(value);
     const comparable = normalizeUtmComparable(value);

@@ -1,4 +1,5 @@
 import { NodeResponse } from "../http/response.js";
+import { correctedFlyerValue } from "../services/utm-value-format.js";
 import { ParsedLinkRequest } from "../domain/parsed-link-request.js";
 import { buildGuidedBuilderValidation } from "../services/guided-builder-validation-service.js";
 import { renderUtmBuilderHtml } from "../views/utm-builder-view.js";
@@ -367,9 +368,9 @@ function buildFormDefaults(item, { duplicate = false } = {}) {
     destination_url: item.destinationUrl ?? "",
     needs_qr: Boolean(item.hasQr),
     utm_campaign: item.utmCampaign ?? "",
-    utm_source: item.utmSource ?? "",
+    utm_source: correctedFlyerValue("source", item.utmSource) ?? item.utmSource ?? "",
     utm_medium: item.utmMedium ?? "",
-    utm_term: item.utmTerm ?? "",
+    utm_term: correctedFlyerValue("term", item.utmTerm) ?? item.utmTerm ?? "",
     utm_content: item.utmContent ?? "",
     campaign_label: item.campaignLabel ?? "",
     external_domain: Boolean(item.externalDomain),

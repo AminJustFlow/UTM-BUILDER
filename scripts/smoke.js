@@ -518,6 +518,7 @@ if (
 
 if (
   formatUtmValue("facebook") !== "Facebook"
+  || formatUtmValue("GMCAccessFlyer") !== "GMCAccessFlyer"
   || formatUtmValue("shop now") !== "ShopNow"
   || formatUtmValue("shop_now") !== "ShopNow"
   || formatUtmValue("shop-now") !== "ShopNow"
@@ -535,6 +536,15 @@ if (
   || formatUtmValue("ma") !== "MA"
 ) {
   throw new Error("PascalCase UTM formatting smoke test failed.");
+}
+
+for (const field of ["source", "term"]) {
+  for (const value of ["GMCAccessFlyer", "GmcaccessFlyer"]) {
+    if (intelligenceService.displayValue(field, value) !== "GMCAccessFlyer"
+      || intelligenceService.canonicalizeValue(field, value) !== "GMCAccessFlyer") {
+      throw new Error(`Incorrect GMC flyer casing for ${field}.`);
+    }
+  }
 }
 
 if (

@@ -19,6 +19,13 @@ const PRESERVED_PHRASES = new Map([
 
 export const CANONICAL_QR_CODE_MEDIUM = "QRCode";
 
+export function correctedFlyerValue(field, value) {
+  if ((field === "source" || field === "term") && normalizeToken(value) === "gmcaccessflyer") {
+    return "GMCAccessFlyer";
+  }
+  return null;
+}
+
 export function formatUtmValue(value) {
   const text = String(value ?? "").trim();
   if (!text) {
@@ -72,6 +79,8 @@ function formatUtmToken(token) {
     return preserved;
   }
 
+  // Keep a leading acronym attached to the following title-cased word.
+  if (/^[A-Z]{2,}[A-Z][a-z]/u.test(token)) return token;
   return normalized.charAt(0).toUpperCase() + normalized.slice(1);
 }
 
