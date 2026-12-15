@@ -160,7 +160,8 @@ if (
   || approvedClientRowCount("fmb") !== 610
   || approvedClientRowCount("vth") !== 205
   || approvedClientRowCount("rad") !== 9
-  || approvedClientRowCount("lhc") !== 476
+  || approvedClientRowCount("lhc") !== 492
+  || !approvedDictionary.clients.lhc.value_counts.campaign.some(entry => entry.value === "mobilelinks" && Number(entry.count) === 16)
   || approvedDictionary.clients.lhc.value_counts.source.length !== 4
   || approvedClientRowCount("aaa") !== 360
   || Object.keys(approvedDictionary.clients ?? {}).sort().join(",") !== "aaa,cic,fmb,gas,jf,lhc,rad,sfg,vth"

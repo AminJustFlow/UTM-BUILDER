@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""LHC ecosystem 261130, rows 4-34. MobileLinks awaits a live /links/ page.
+"""LHC ecosystem 261130, rows 4-34 and 37. Includes /links/ ahead of publication.
 Gray campaigns are manual. Only the four social sources in rows 44-47 apply.
 """
 
@@ -19,8 +19,8 @@ from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 CLIENT = "LHC"
 APPROVED_HOSTS = {"lnahealthcareers.com", "shop.lnahealthcareers.com", "calendly.com"}
 DEFAULT_STATUS = "completed_without_short_link"
-EXPECTED_DESTINATION_COUNT = 31
-EXPECTED_ROW_COUNT = 476
+EXPECTED_DESTINATION_COUNT = 32
+EXPECTED_ROW_COUNT = 492
 
 CSV_COLUMNS = (
     "request_id", "status", "client", "channel", "asset_type",
@@ -88,6 +88,7 @@ DESTINATION_RULES = (
     DestinationRule("PurchaseScrubs", "https://shop.lnahealthcareers.com/", "Admissions", "PurchaseScrubs", ('Shop', 'Purchase', 'Explore', None)),
     DestinationRule("ContactUs", "https://lnahealthcareers.com/contact-us/", "ContactUs", "LandingPage", ('Shop', 'Learn', 'Explore', None)),
     DestinationRule("RefundPolicy", "https://lnahealthcareers.com/refund-policy/", "RefundPolicy", "LandingPage", ('Contact', None)),
+    DestinationRule("MobileLinks", "https://lnahealthcareers.com/links/", "MobileLinks", "LandingPage"),
 )
 
 
@@ -176,7 +177,7 @@ def validate_rows(rows: Sequence[dict[str, object]]) -> None:
         if (content and query.get("utm_content") != content) or (not content and "utm_content" in query):
             errors.append(f"Content mismatch in request {row['request_id']}.")
             break
-        if str(row["utm_campaign"]) in {"LimitedCampaign", "MetaAdCampaignName", "Website", "NewsAndUpdates", "Community", "MobileLinks"}:
+        if str(row["utm_campaign"]) in {"LimitedCampaign", "MetaAdCampaignName", "Website", "NewsAndUpdates", "Community"}:
             errors.append(f"Manual or unresolved campaign generated in request {row['request_id']}.")
             break
     if errors:
@@ -192,7 +193,7 @@ def write_csv(rows: Iterable[dict[str, object]], output_path: Path) -> None:
 
 
 def main(argv: Optional[Sequence[str]] = None) -> int:
-    parser = argparse.ArgumentParser(description="Generate the 476-row LHC starter UTM library.")
+    parser = argparse.ArgumentParser(description="Generate the 492-row LHC starter UTM library.")
     parser.add_argument("--output", type=Path, default=Path("lhc-starter-utm-import.csv"))
     parser.add_argument("--start-id", type=int, default=1)
     parser.add_argument("--timestamp", type=validate_timestamp, default=None)
