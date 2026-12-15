@@ -503,6 +503,39 @@ const manualClients = {
     domains: ["900degrees.com"],
     taxonomyKey: "900"
   },
+  lhc: {
+    displayName: "LHC",
+    aliases: ["lhc", "lna health careers", "lnahealthcareers"],
+    domains: ["lnahealthcareers.com", "shop.lnahealthcareers.com"],
+    taxonomyKey: "lhc",
+    authoritativeTaxonomy: {
+      sources: ["Facebook", "GMB", "Instagram", "LinkedIn"],
+      mediums: ["Social"],
+      campaigns: ["HomePage", "CertificatePrograms", "StudentResources", "AboutUs", "Admissions", "ContactUs", "RefundPolicy", "MobileLinks"],
+      terms: ["LandingPage", "LicensedNursingAssistant", "LPNTrainingProgram", "MedicationNursingAssistant", "PhlebotomyTechnician", "MedicalAssistant", "CPRBasicLifeSupport", "EKGTechnician", "IVTherapy", "LNARefresherCourse", "PhlebotomyRefresherCourse", "TestingAndLicensing", "JobFairs", "ContinuingEducationUnits", "OurMission", "CustomStaffDevelopmentSolutions", "FacultyAndStaff", "JoinOurTeam", "FAQs", "OnlineApplication", "ScheduleYourLPNInterview", "ProgramCatalogAndHandbook", "CourseSchedules", "FinancialAssistance", "PurchaseScrubs"],
+      contents: ["Read", "Learn", "Explore", "Meet", "Apply", "Register", "Schedule", "Shop", "Purchase", "Contact", "Profile"],
+      combinations: []
+    },
+    guidance: {
+      summary: "Choose the campaign for the destination section. Reserve MobileLinks for /links/.",
+      campaignProfiles: [
+        ["HomePage", "Use only for the LNA Health Careers homepage."],
+        ["CertificatePrograms", "Use for the program directory and individual training or refresher courses."],
+        ["StudentResources", "Use for testing and licensing, job fairs and continuing education."],
+        ["AboutUs", "Use for organization, staff, careers and FAQ pages.", "For JoinOurTeam use Meet, Learn or Explore. Otherwise use Read, Learn or Explore."],
+        ["Admissions", "Use for admissions, applications, interviews, schedules, financial assistance and scrubs.", "Use Apply or Register for applications, Schedule for interviews and Shop, Purchase or Explore for scrubs. Otherwise use Read, Learn or Explore."],
+        ["ContactUs", "Use for the contact page.", "Use Shop, Learn or Explore."],
+        ["RefundPolicy", "Use for the refund policy.", "Use Contact.", "Contact"],
+        ["MobileLinks", "Use only for /links/ once published.", "Use Read, Learn or Explore. Use Profile for a social profile."]
+      ].map(([campaign, guideline, help = "Use Read, Learn or Explore.", placeholder = "Learn"]) => ({
+        campaign, guideline, priority: campaign === "MobileLinks" ? 3 : 1,
+        fields: {
+          term: { label: "Term - Page", help: "Use LandingPage or the approved page name.", placeholder: "LandingPage" },
+          content: { label: "Content - Message or CTA", help: help + " Content may be left blank.", placeholder }
+        }
+      }))
+    }
+  },
   aaa: {
     displayName: "AAA",
     aliases: ["aaa", "aaa pump", "aaa pump service"],

@@ -22,9 +22,19 @@
         "unique_clients": 1
       },
       {
+        "value": "aboutus",
+        "count": 196,
+        "unique_clients": 2
+      },
+      {
         "value": "services",
         "count": 190,
         "unique_clients": 2
+      },
+      {
+        "value": "certificateprograms",
+        "count": 176,
+        "unique_clients": 1
       },
       {
         "value": "products",
@@ -38,11 +48,11 @@
       },
       {
         "value": "homepage",
-        "count": 107,
-        "unique_clients": 6
+        "count": 123,
+        "unique_clients": 7
       },
       {
-        "value": "aboutus",
+        "value": "admissions",
         "count": 100,
         "unique_clients": 1
       },
@@ -58,6 +68,11 @@
       },
       {
         "value": "apartments",
+        "count": 64,
+        "unique_clients": 1
+      },
+      {
+        "value": "studentresources",
         "count": 64,
         "unique_clients": 1
       },
@@ -137,6 +152,11 @@
         "unique_clients": 1
       },
       {
+        "value": "contactus",
+        "count": 24,
+        "unique_clients": 2
+      },
+      {
         "value": "electricmotorrepairs",
         "count": 20,
         "unique_clients": 1
@@ -182,7 +202,7 @@
         "unique_clients": 1
       },
       {
-        "value": "contactus",
+        "value": "refundpolicy",
         "count": 8,
         "unique_clients": 1
       },
@@ -195,23 +215,23 @@
     "source": [
       {
         "value": "facebook",
-        "count": 607,
-        "unique_clients": 7
+        "count": 726,
+        "unique_clients": 8
       },
       {
         "value": "instagram",
-        "count": 607,
-        "unique_clients": 7
+        "count": 726,
+        "unique_clients": 8
       },
       {
         "value": "linkedin",
-        "count": 607,
-        "unique_clients": 7
+        "count": 726,
+        "unique_clients": 8
       },
       {
         "value": "gmb",
-        "count": 605,
-        "unique_clients": 6
+        "count": 724,
+        "unique_clients": 7
       },
       {
         "value": "constantcontact",
@@ -242,8 +262,8 @@
     "medium": [
       {
         "value": "social",
-        "count": 2428,
-        "unique_clients": 7
+        "count": 2904,
+        "unique_clients": 8
       },
       {
         "value": "email",
@@ -259,13 +279,13 @@
     "term": [
       {
         "value": "landingpage",
-        "count": 635,
-        "unique_clients": 6
+        "count": 739,
+        "unique_clients": 7
       },
       {
         "value": "faqs",
-        "count": 36,
-        "unique_clients": 2
+        "count": 52,
+        "unique_clients": 3
       },
       {
         "value": "commercial",
@@ -658,12 +678,117 @@
         "unique_clients": 1
       },
       {
+        "value": "continuingeducationunits",
+        "count": 16,
+        "unique_clients": 1
+      },
+      {
+        "value": "courseschedules",
+        "count": 16,
+        "unique_clients": 1
+      },
+      {
+        "value": "cprbasiclifesupport",
+        "count": 16,
+        "unique_clients": 1
+      },
+      {
+        "value": "customstaffdevelopmentsolutions",
+        "count": 16,
+        "unique_clients": 1
+      },
+      {
+        "value": "ekgtechnician",
+        "count": 16,
+        "unique_clients": 1
+      },
+      {
+        "value": "facultyandstaff",
+        "count": 16,
+        "unique_clients": 1
+      },
+      {
+        "value": "financialassistance",
+        "count": 16,
+        "unique_clients": 1
+      },
+      {
+        "value": "ivtherapy",
+        "count": 16,
+        "unique_clients": 1
+      },
+      {
+        "value": "jobfairs",
+        "count": 16,
+        "unique_clients": 1
+      },
+      {
+        "value": "joinourteam",
+        "count": 16,
+        "unique_clients": 1
+      },
+      {
+        "value": "licensednursingassistant",
+        "count": 16,
+        "unique_clients": 1
+      },
+      {
         "value": "lifestyle",
         "count": 16,
         "unique_clients": 1
       },
       {
+        "value": "lnarefreshercourse",
+        "count": 16,
+        "unique_clients": 1
+      },
+      {
+        "value": "lpntrainingprogram",
+        "count": 16,
+        "unique_clients": 1
+      },
+      {
+        "value": "medicalassistant",
+        "count": 16,
+        "unique_clients": 1
+      },
+      {
+        "value": "medicationnursingassistant",
+        "count": 16,
+        "unique_clients": 1
+      },
+      {
+        "value": "ourmission",
+        "count": 16,
+        "unique_clients": 1
+      },
+      {
         "value": "pastevents",
+        "count": 16,
+        "unique_clients": 1
+      },
+      {
+        "value": "phlebotomyrefreshercourse",
+        "count": 16,
+        "unique_clients": 1
+      },
+      {
+        "value": "phlebotomytechnician",
+        "count": 16,
+        "unique_clients": 1
+      },
+      {
+        "value": "programcatalogandhandbook",
+        "count": 16,
+        "unique_clients": 1
+      },
+      {
+        "value": "purchasescrubs",
+        "count": 16,
+        "unique_clients": 1
+      },
+      {
+        "value": "testingandlicensing",
         "count": 16,
         "unique_clients": 1
       },
@@ -888,6 +1013,11 @@
         "unique_clients": 1
       },
       {
+        "value": "onlineapplication",
+        "count": 12,
+        "unique_clients": 1
+      },
+      {
         "value": "contactus",
         "count": 10,
         "unique_clients": 1
@@ -899,6 +1029,11 @@
       },
       {
         "value": "bookatourwithrayshonda",
+        "count": 8,
+        "unique_clients": 1
+      },
+      {
+        "value": "scheduleyourlpninterview",
         "count": 8,
         "unique_clients": 1
       },
@@ -926,23 +1061,23 @@
     "content": [
       {
         "value": "learn",
-        "count": 771,
-        "unique_clients": 7
+        "count": 879,
+        "unique_clients": 8
       },
       {
         "value": "explore",
-        "count": 744,
-        "unique_clients": 6
+        "count": 856,
+        "unique_clients": 7
       },
       {
         "value": "read",
-        "count": 228,
-        "unique_clients": 6
+        "count": 328,
+        "unique_clients": 7
       },
       {
         "value": "shop",
-        "count": 165,
-        "unique_clients": 2
+        "count": 173,
+        "unique_clients": 3
       },
       {
         "value": "visit",
@@ -950,14 +1085,14 @@
         "unique_clients": 1
       },
       {
+        "value": "contact",
+        "count": 33,
+        "unique_clients": 6
+      },
+      {
         "value": "support",
         "count": 30,
         "unique_clients": 1
-      },
-      {
-        "value": "contact",
-        "count": 29,
-        "unique_clients": 5
       },
       {
         "value": "book",
@@ -976,8 +1111,13 @@
       },
       {
         "value": "apply",
-        "count": 5,
-        "unique_clients": 1
+        "count": 9,
+        "unique_clients": 2
+      },
+      {
+        "value": "register",
+        "count": 9,
+        "unique_clients": 2
       },
       {
         "value": "buy",
@@ -1000,9 +1140,9 @@
         "unique_clients": 1
       },
       {
-        "value": "register",
+        "value": "purchase",
         "count": 5,
-        "unique_clients": 1
+        "unique_clients": 2
       },
       {
         "value": "request",
@@ -1035,13 +1175,18 @@
         "unique_clients": 1
       },
       {
-        "value": "search",
+        "value": "meet",
         "count": 4,
         "unique_clients": 1
       },
       {
-        "value": "purchase",
-        "count": 1,
+        "value": "schedule",
+        "count": 4,
+        "unique_clients": 1
+      },
+      {
+        "value": "search",
+        "count": 4,
         "unique_clients": 1
       },
       {
@@ -1108,28 +1253,50 @@
     ],
     "aboutus": [
       {
+        "value": "facebook",
+        "count": 44,
+        "unique_clients": 2
+      },
+      {
+        "value": "gmb",
+        "count": 44,
+        "unique_clients": 2
+      },
+      {
+        "value": "instagram",
+        "count": 44,
+        "unique_clients": 2
+      },
+      {
+        "value": "linkedin",
+        "count": 44,
+        "unique_clients": 2
+      },
+      {
         "value": "constantcontact",
         "count": 20,
         "unique_clients": 1
-      },
+      }
+    ],
+    "admissions": [
       {
         "value": "facebook",
-        "count": 20,
+        "count": 25,
         "unique_clients": 1
       },
       {
         "value": "gmb",
-        "count": 20,
+        "count": 25,
         "unique_clients": 1
       },
       {
         "value": "instagram",
-        "count": 20,
+        "count": 25,
         "unique_clients": 1
       },
       {
         "value": "linkedin",
-        "count": 20,
+        "count": 25,
         "unique_clients": 1
       }
     ],
@@ -1211,6 +1378,28 @@
         "unique_clients": 2
       }
     ],
+    "certificateprograms": [
+      {
+        "value": "facebook",
+        "count": 44,
+        "unique_clients": 1
+      },
+      {
+        "value": "gmb",
+        "count": 44,
+        "unique_clients": 1
+      },
+      {
+        "value": "instagram",
+        "count": 44,
+        "unique_clients": 1
+      },
+      {
+        "value": "linkedin",
+        "count": 44,
+        "unique_clients": 1
+      }
+    ],
     "commercial": [
       {
         "value": "constantcontact",
@@ -1268,23 +1457,23 @@
     "contactus": [
       {
         "value": "facebook",
-        "count": 2,
-        "unique_clients": 1
+        "count": 6,
+        "unique_clients": 2
       },
       {
         "value": "gmb",
-        "count": 2,
-        "unique_clients": 1
+        "count": 6,
+        "unique_clients": 2
       },
       {
         "value": "instagram",
-        "count": 2,
-        "unique_clients": 1
+        "count": 6,
+        "unique_clients": 2
       },
       {
         "value": "linkedin",
-        "count": 2,
-        "unique_clients": 1
+        "count": 6,
+        "unique_clients": 2
       }
     ],
     "dine": [
@@ -1452,23 +1641,23 @@
     "homepage": [
       {
         "value": "facebook",
-        "count": 22,
-        "unique_clients": 6
+        "count": 26,
+        "unique_clients": 7
       },
       {
         "value": "gmb",
-        "count": 22,
-        "unique_clients": 6
+        "count": 26,
+        "unique_clients": 7
       },
       {
         "value": "instagram",
-        "count": 22,
-        "unique_clients": 6
+        "count": 26,
+        "unique_clients": 7
       },
       {
         "value": "linkedin",
-        "count": 22,
-        "unique_clients": 6
+        "count": 26,
+        "unique_clients": 7
       },
       {
         "value": "constantcontact",
@@ -1729,6 +1918,28 @@
         "unique_clients": 1
       }
     ],
+    "refundpolicy": [
+      {
+        "value": "facebook",
+        "count": 2,
+        "unique_clients": 1
+      },
+      {
+        "value": "gmb",
+        "count": 2,
+        "unique_clients": 1
+      },
+      {
+        "value": "instagram",
+        "count": 2,
+        "unique_clients": 1
+      },
+      {
+        "value": "linkedin",
+        "count": 2,
+        "unique_clients": 1
+      }
+    ],
     "resources": [
       {
         "value": "constantcontact",
@@ -1910,6 +2121,28 @@
       {
         "value": "linkedin",
         "count": 3,
+        "unique_clients": 1
+      }
+    ],
+    "studentresources": [
+      {
+        "value": "facebook",
+        "count": 16,
+        "unique_clients": 1
+      },
+      {
+        "value": "gmb",
+        "count": 16,
+        "unique_clients": 1
+      },
+      {
+        "value": "instagram",
+        "count": 16,
+        "unique_clients": 1
+      },
+      {
+        "value": "linkedin",
+        "count": 16,
         "unique_clients": 1
       }
     ],
@@ -2072,12 +2305,19 @@
     "aboutus": [
       {
         "value": "social",
-        "count": 80,
-        "unique_clients": 1
+        "count": 176,
+        "unique_clients": 2
       },
       {
         "value": "email",
         "count": 20,
+        "unique_clients": 1
+      }
+    ],
+    "admissions": [
+      {
+        "value": "social",
+        "count": 100,
         "unique_clients": 1
       }
     ],
@@ -2114,6 +2354,13 @@
         "unique_clients": 2
       }
     ],
+    "certificateprograms": [
+      {
+        "value": "social",
+        "count": 176,
+        "unique_clients": 1
+      }
+    ],
     "commercial": [
       {
         "value": "social",
@@ -2141,8 +2388,8 @@
     "contactus": [
       {
         "value": "social",
-        "count": 8,
-        "unique_clients": 1
+        "count": 24,
+        "unique_clients": 2
       }
     ],
     "dine": [
@@ -2220,8 +2467,8 @@
     "homepage": [
       {
         "value": "social",
-        "count": 88,
-        "unique_clients": 6
+        "count": 104,
+        "unique_clients": 7
       },
       {
         "value": "email",
@@ -2342,6 +2589,13 @@
         "unique_clients": 1
       }
     ],
+    "refundpolicy": [
+      {
+        "value": "social",
+        "count": 8,
+        "unique_clients": 1
+      }
+    ],
     "resources": [
       {
         "value": "social",
@@ -2421,6 +2675,13 @@
         "unique_clients": 1
       }
     ],
+    "studentresources": [
+      {
+        "value": "social",
+        "count": 64,
+        "unique_clients": 1
+      }
+    ],
     "support": [
       {
         "value": "social",
@@ -2495,15 +2756,15 @@
     "facebook": [
       {
         "value": "social",
-        "count": 607,
-        "unique_clients": 7
+        "count": 726,
+        "unique_clients": 8
       }
     ],
     "gmb": [
       {
         "value": "social",
-        "count": 605,
-        "unique_clients": 6
+        "count": 724,
+        "unique_clients": 7
       }
     ],
     "gsaad": [
@@ -2516,15 +2777,15 @@
     "instagram": [
       {
         "value": "social",
-        "count": 607,
-        "unique_clients": 7
+        "count": 726,
+        "unique_clients": 8
       }
     ],
     "linkedin": [
       {
         "value": "social",
-        "count": 607,
-        "unique_clients": 7
+        "count": 726,
+        "unique_clients": 8
       }
     ],
     "twitter": [
@@ -2649,12 +2910,12 @@
     ],
     "aboutus": [
       {
-        "value": "contact",
-        "count": 20,
-        "unique_clients": 1
+        "value": "landingpage",
+        "count": 36,
+        "unique_clients": 2
       },
       {
-        "value": "landingpage",
+        "value": "contact",
         "count": 20,
         "unique_clients": 1
       },
@@ -2671,6 +2932,68 @@
       {
         "value": "products",
         "count": 20,
+        "unique_clients": 1
+      },
+      {
+        "value": "customstaffdevelopmentsolutions",
+        "count": 16,
+        "unique_clients": 1
+      },
+      {
+        "value": "facultyandstaff",
+        "count": 16,
+        "unique_clients": 1
+      },
+      {
+        "value": "faqs",
+        "count": 16,
+        "unique_clients": 1
+      },
+      {
+        "value": "joinourteam",
+        "count": 16,
+        "unique_clients": 1
+      },
+      {
+        "value": "ourmission",
+        "count": 16,
+        "unique_clients": 1
+      }
+    ],
+    "admissions": [
+      {
+        "value": "courseschedules",
+        "count": 16,
+        "unique_clients": 1
+      },
+      {
+        "value": "financialassistance",
+        "count": 16,
+        "unique_clients": 1
+      },
+      {
+        "value": "landingpage",
+        "count": 16,
+        "unique_clients": 1
+      },
+      {
+        "value": "programcatalogandhandbook",
+        "count": 16,
+        "unique_clients": 1
+      },
+      {
+        "value": "purchasescrubs",
+        "count": 16,
+        "unique_clients": 1
+      },
+      {
+        "value": "onlineapplication",
+        "count": 12,
+        "unique_clients": 1
+      },
+      {
+        "value": "scheduleyourlpninterview",
+        "count": 8,
         "unique_clients": 1
       }
     ],
@@ -2732,6 +3055,63 @@
         "unique_clients": 1
       }
     ],
+    "certificateprograms": [
+      {
+        "value": "cprbasiclifesupport",
+        "count": 16,
+        "unique_clients": 1
+      },
+      {
+        "value": "ekgtechnician",
+        "count": 16,
+        "unique_clients": 1
+      },
+      {
+        "value": "ivtherapy",
+        "count": 16,
+        "unique_clients": 1
+      },
+      {
+        "value": "landingpage",
+        "count": 16,
+        "unique_clients": 1
+      },
+      {
+        "value": "licensednursingassistant",
+        "count": 16,
+        "unique_clients": 1
+      },
+      {
+        "value": "lnarefreshercourse",
+        "count": 16,
+        "unique_clients": 1
+      },
+      {
+        "value": "lpntrainingprogram",
+        "count": 16,
+        "unique_clients": 1
+      },
+      {
+        "value": "medicalassistant",
+        "count": 16,
+        "unique_clients": 1
+      },
+      {
+        "value": "medicationnursingassistant",
+        "count": 16,
+        "unique_clients": 1
+      },
+      {
+        "value": "phlebotomyrefreshercourse",
+        "count": 16,
+        "unique_clients": 1
+      },
+      {
+        "value": "phlebotomytechnician",
+        "count": 16,
+        "unique_clients": 1
+      }
+    ],
     "commercial": [
       {
         "value": "commercialgaragedoors",
@@ -2759,8 +3139,8 @@
     "contactus": [
       {
         "value": "landingpage",
-        "count": 8,
-        "unique_clients": 1
+        "count": 24,
+        "unique_clients": 2
       }
     ],
     "dine": [
@@ -2918,8 +3298,8 @@
     "homepage": [
       {
         "value": "landingpage",
-        "count": 107,
-        "unique_clients": 6
+        "count": 123,
+        "unique_clients": 7
       }
     ],
     "houseplants": [
@@ -3125,6 +3505,13 @@
         "unique_clients": 1
       }
     ],
+    "refundpolicy": [
+      {
+        "value": "landingpage",
+        "count": 8,
+        "unique_clients": 1
+      }
+    ],
     "resources": [
       {
         "value": "buyingguide",
@@ -3256,6 +3643,28 @@
       {
         "value": "landingpage",
         "count": 15,
+        "unique_clients": 1
+      }
+    ],
+    "studentresources": [
+      {
+        "value": "continuingeducationunits",
+        "count": 16,
+        "unique_clients": 1
+      },
+      {
+        "value": "jobfairs",
+        "count": 16,
+        "unique_clients": 1
+      },
+      {
+        "value": "landingpage",
+        "count": 16,
+        "unique_clients": 1
+      },
+      {
+        "value": "testingandlicensing",
+        "count": 16,
         "unique_clients": 1
       }
     ],
@@ -3493,17 +3902,64 @@
     "aboutus": [
       {
         "value": "explore",
-        "count": 25,
+        "count": 49,
+        "unique_clients": 2
+      },
+      {
+        "value": "learn",
+        "count": 49,
+        "unique_clients": 2
+      },
+      {
+        "value": "read",
+        "count": 45,
+        "unique_clients": 2
+      },
+      {
+        "value": "meet",
+        "count": 4,
+        "unique_clients": 1
+      }
+    ],
+    "admissions": [
+      {
+        "value": "explore",
+        "count": 20,
         "unique_clients": 1
       },
       {
         "value": "learn",
-        "count": 25,
+        "count": 16,
         "unique_clients": 1
       },
       {
         "value": "read",
-        "count": 25,
+        "count": 16,
+        "unique_clients": 1
+      },
+      {
+        "value": "apply",
+        "count": 4,
+        "unique_clients": 1
+      },
+      {
+        "value": "purchase",
+        "count": 4,
+        "unique_clients": 1
+      },
+      {
+        "value": "register",
+        "count": 4,
+        "unique_clients": 1
+      },
+      {
+        "value": "schedule",
+        "count": 4,
+        "unique_clients": 1
+      },
+      {
+        "value": "shop",
+        "count": 4,
         "unique_clients": 1
       }
     ],
@@ -3553,6 +4009,23 @@
         "unique_clients": 1
       }
     ],
+    "certificateprograms": [
+      {
+        "value": "explore",
+        "count": 44,
+        "unique_clients": 1
+      },
+      {
+        "value": "learn",
+        "count": 44,
+        "unique_clients": 1
+      },
+      {
+        "value": "read",
+        "count": 44,
+        "unique_clients": 1
+      }
+    ],
     "commercial": [
       {
         "value": "explore",
@@ -3575,6 +4048,21 @@
     "contactus": [
       {
         "value": "contact",
+        "count": 4,
+        "unique_clients": 1
+      },
+      {
+        "value": "explore",
+        "count": 4,
+        "unique_clients": 1
+      },
+      {
+        "value": "learn",
+        "count": 4,
+        "unique_clients": 1
+      },
+      {
+        "value": "shop",
         "count": 4,
         "unique_clients": 1
       }
@@ -3684,18 +4172,18 @@
     "homepage": [
       {
         "value": "explore",
-        "count": 29,
-        "unique_clients": 6
+        "count": 33,
+        "unique_clients": 7
       },
       {
         "value": "learn",
-        "count": 29,
-        "unique_clients": 6
+        "count": 33,
+        "unique_clients": 7
       },
       {
         "value": "read",
-        "count": 14,
-        "unique_clients": 3
+        "count": 18,
+        "unique_clients": 4
       },
       {
         "value": "shop",
@@ -3851,6 +4339,13 @@
         "unique_clients": 1
       }
     ],
+    "refundpolicy": [
+      {
+        "value": "contact",
+        "count": 4,
+        "unique_clients": 1
+      }
+    ],
     "resources": [
       {
         "value": "explore",
@@ -3952,6 +4447,23 @@
       {
         "value": "shop",
         "count": 5,
+        "unique_clients": 1
+      }
+    ],
+    "studentresources": [
+      {
+        "value": "explore",
+        "count": 16,
+        "unique_clients": 1
+      },
+      {
+        "value": "learn",
+        "count": 16,
+        "unique_clients": 1
+      },
+      {
+        "value": "read",
+        "count": 16,
         "unique_clients": 1
       }
     ],
@@ -7696,6 +8208,804 @@
         ]
       },
       "campaign_to_contents": {}
+    },
+    "lhc": {
+      "value_counts": {
+        "campaign": [
+          {
+            "value": "certificateprograms",
+            "count": 176,
+            "unique_clients": 1
+          },
+          {
+            "value": "admissions",
+            "count": 100,
+            "unique_clients": 1
+          },
+          {
+            "value": "aboutus",
+            "count": 96,
+            "unique_clients": 1
+          },
+          {
+            "value": "studentresources",
+            "count": 64,
+            "unique_clients": 1
+          },
+          {
+            "value": "contactus",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "homepage",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "refundpolicy",
+            "count": 8,
+            "unique_clients": 1
+          }
+        ],
+        "source": [
+          {
+            "value": "facebook",
+            "count": 119,
+            "unique_clients": 1
+          },
+          {
+            "value": "gmb",
+            "count": 119,
+            "unique_clients": 1
+          },
+          {
+            "value": "instagram",
+            "count": 119,
+            "unique_clients": 1
+          },
+          {
+            "value": "linkedin",
+            "count": 119,
+            "unique_clients": 1
+          }
+        ],
+        "medium": [
+          {
+            "value": "social",
+            "count": 476,
+            "unique_clients": 1
+          }
+        ],
+        "term": [
+          {
+            "value": "landingpage",
+            "count": 104,
+            "unique_clients": 1
+          },
+          {
+            "value": "continuingeducationunits",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "courseschedules",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "cprbasiclifesupport",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "customstaffdevelopmentsolutions",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "ekgtechnician",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "facultyandstaff",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "faqs",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "financialassistance",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "ivtherapy",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "jobfairs",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "joinourteam",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "licensednursingassistant",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "lnarefreshercourse",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "lpntrainingprogram",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "medicalassistant",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "medicationnursingassistant",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "ourmission",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "phlebotomyrefreshercourse",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "phlebotomytechnician",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "programcatalogandhandbook",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "purchasescrubs",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "testingandlicensing",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "onlineapplication",
+            "count": 12,
+            "unique_clients": 1
+          },
+          {
+            "value": "scheduleyourlpninterview",
+            "count": 8,
+            "unique_clients": 1
+          }
+        ],
+        "content": [
+          {
+            "value": "explore",
+            "count": 112,
+            "unique_clients": 1
+          },
+          {
+            "value": "learn",
+            "count": 108,
+            "unique_clients": 1
+          },
+          {
+            "value": "read",
+            "count": 100,
+            "unique_clients": 1
+          },
+          {
+            "value": "shop",
+            "count": 8,
+            "unique_clients": 1
+          },
+          {
+            "value": "apply",
+            "count": 4,
+            "unique_clients": 1
+          },
+          {
+            "value": "contact",
+            "count": 4,
+            "unique_clients": 1
+          },
+          {
+            "value": "meet",
+            "count": 4,
+            "unique_clients": 1
+          },
+          {
+            "value": "purchase",
+            "count": 4,
+            "unique_clients": 1
+          },
+          {
+            "value": "register",
+            "count": 4,
+            "unique_clients": 1
+          },
+          {
+            "value": "schedule",
+            "count": 4,
+            "unique_clients": 1
+          }
+        ]
+      },
+      "campaign_to_sources": {
+        "aboutus": [
+          {
+            "value": "facebook",
+            "count": 24,
+            "unique_clients": 1
+          },
+          {
+            "value": "gmb",
+            "count": 24,
+            "unique_clients": 1
+          },
+          {
+            "value": "instagram",
+            "count": 24,
+            "unique_clients": 1
+          },
+          {
+            "value": "linkedin",
+            "count": 24,
+            "unique_clients": 1
+          }
+        ],
+        "admissions": [
+          {
+            "value": "facebook",
+            "count": 25,
+            "unique_clients": 1
+          },
+          {
+            "value": "gmb",
+            "count": 25,
+            "unique_clients": 1
+          },
+          {
+            "value": "instagram",
+            "count": 25,
+            "unique_clients": 1
+          },
+          {
+            "value": "linkedin",
+            "count": 25,
+            "unique_clients": 1
+          }
+        ],
+        "certificateprograms": [
+          {
+            "value": "facebook",
+            "count": 44,
+            "unique_clients": 1
+          },
+          {
+            "value": "gmb",
+            "count": 44,
+            "unique_clients": 1
+          },
+          {
+            "value": "instagram",
+            "count": 44,
+            "unique_clients": 1
+          },
+          {
+            "value": "linkedin",
+            "count": 44,
+            "unique_clients": 1
+          }
+        ],
+        "contactus": [
+          {
+            "value": "facebook",
+            "count": 4,
+            "unique_clients": 1
+          },
+          {
+            "value": "gmb",
+            "count": 4,
+            "unique_clients": 1
+          },
+          {
+            "value": "instagram",
+            "count": 4,
+            "unique_clients": 1
+          },
+          {
+            "value": "linkedin",
+            "count": 4,
+            "unique_clients": 1
+          }
+        ],
+        "homepage": [
+          {
+            "value": "facebook",
+            "count": 4,
+            "unique_clients": 1
+          },
+          {
+            "value": "gmb",
+            "count": 4,
+            "unique_clients": 1
+          },
+          {
+            "value": "instagram",
+            "count": 4,
+            "unique_clients": 1
+          },
+          {
+            "value": "linkedin",
+            "count": 4,
+            "unique_clients": 1
+          }
+        ],
+        "refundpolicy": [
+          {
+            "value": "facebook",
+            "count": 2,
+            "unique_clients": 1
+          },
+          {
+            "value": "gmb",
+            "count": 2,
+            "unique_clients": 1
+          },
+          {
+            "value": "instagram",
+            "count": 2,
+            "unique_clients": 1
+          },
+          {
+            "value": "linkedin",
+            "count": 2,
+            "unique_clients": 1
+          }
+        ],
+        "studentresources": [
+          {
+            "value": "facebook",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "gmb",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "instagram",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "linkedin",
+            "count": 16,
+            "unique_clients": 1
+          }
+        ]
+      },
+      "campaign_to_mediums": {
+        "aboutus": [
+          {
+            "value": "social",
+            "count": 96,
+            "unique_clients": 1
+          }
+        ],
+        "admissions": [
+          {
+            "value": "social",
+            "count": 100,
+            "unique_clients": 1
+          }
+        ],
+        "certificateprograms": [
+          {
+            "value": "social",
+            "count": 176,
+            "unique_clients": 1
+          }
+        ],
+        "contactus": [
+          {
+            "value": "social",
+            "count": 16,
+            "unique_clients": 1
+          }
+        ],
+        "homepage": [
+          {
+            "value": "social",
+            "count": 16,
+            "unique_clients": 1
+          }
+        ],
+        "refundpolicy": [
+          {
+            "value": "social",
+            "count": 8,
+            "unique_clients": 1
+          }
+        ],
+        "studentresources": [
+          {
+            "value": "social",
+            "count": 64,
+            "unique_clients": 1
+          }
+        ]
+      },
+      "source_to_mediums": {
+        "facebook": [
+          {
+            "value": "social",
+            "count": 119,
+            "unique_clients": 1
+          }
+        ],
+        "gmb": [
+          {
+            "value": "social",
+            "count": 119,
+            "unique_clients": 1
+          }
+        ],
+        "instagram": [
+          {
+            "value": "social",
+            "count": 119,
+            "unique_clients": 1
+          }
+        ],
+        "linkedin": [
+          {
+            "value": "social",
+            "count": 119,
+            "unique_clients": 1
+          }
+        ]
+      },
+      "campaign_to_terms": {
+        "aboutus": [
+          {
+            "value": "customstaffdevelopmentsolutions",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "facultyandstaff",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "faqs",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "joinourteam",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "landingpage",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "ourmission",
+            "count": 16,
+            "unique_clients": 1
+          }
+        ],
+        "admissions": [
+          {
+            "value": "courseschedules",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "financialassistance",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "landingpage",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "programcatalogandhandbook",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "purchasescrubs",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "onlineapplication",
+            "count": 12,
+            "unique_clients": 1
+          },
+          {
+            "value": "scheduleyourlpninterview",
+            "count": 8,
+            "unique_clients": 1
+          }
+        ],
+        "certificateprograms": [
+          {
+            "value": "cprbasiclifesupport",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "ekgtechnician",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "ivtherapy",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "landingpage",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "licensednursingassistant",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "lnarefreshercourse",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "lpntrainingprogram",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "medicalassistant",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "medicationnursingassistant",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "phlebotomyrefreshercourse",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "phlebotomytechnician",
+            "count": 16,
+            "unique_clients": 1
+          }
+        ],
+        "contactus": [
+          {
+            "value": "landingpage",
+            "count": 16,
+            "unique_clients": 1
+          }
+        ],
+        "homepage": [
+          {
+            "value": "landingpage",
+            "count": 16,
+            "unique_clients": 1
+          }
+        ],
+        "refundpolicy": [
+          {
+            "value": "landingpage",
+            "count": 8,
+            "unique_clients": 1
+          }
+        ],
+        "studentresources": [
+          {
+            "value": "continuingeducationunits",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "jobfairs",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "landingpage",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "testingandlicensing",
+            "count": 16,
+            "unique_clients": 1
+          }
+        ]
+      },
+      "campaign_to_contents": {
+        "aboutus": [
+          {
+            "value": "explore",
+            "count": 24,
+            "unique_clients": 1
+          },
+          {
+            "value": "learn",
+            "count": 24,
+            "unique_clients": 1
+          },
+          {
+            "value": "read",
+            "count": 20,
+            "unique_clients": 1
+          },
+          {
+            "value": "meet",
+            "count": 4,
+            "unique_clients": 1
+          }
+        ],
+        "admissions": [
+          {
+            "value": "explore",
+            "count": 20,
+            "unique_clients": 1
+          },
+          {
+            "value": "learn",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "read",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "apply",
+            "count": 4,
+            "unique_clients": 1
+          },
+          {
+            "value": "purchase",
+            "count": 4,
+            "unique_clients": 1
+          },
+          {
+            "value": "register",
+            "count": 4,
+            "unique_clients": 1
+          },
+          {
+            "value": "schedule",
+            "count": 4,
+            "unique_clients": 1
+          },
+          {
+            "value": "shop",
+            "count": 4,
+            "unique_clients": 1
+          }
+        ],
+        "certificateprograms": [
+          {
+            "value": "explore",
+            "count": 44,
+            "unique_clients": 1
+          },
+          {
+            "value": "learn",
+            "count": 44,
+            "unique_clients": 1
+          },
+          {
+            "value": "read",
+            "count": 44,
+            "unique_clients": 1
+          }
+        ],
+        "contactus": [
+          {
+            "value": "explore",
+            "count": 4,
+            "unique_clients": 1
+          },
+          {
+            "value": "learn",
+            "count": 4,
+            "unique_clients": 1
+          },
+          {
+            "value": "shop",
+            "count": 4,
+            "unique_clients": 1
+          }
+        ],
+        "homepage": [
+          {
+            "value": "explore",
+            "count": 4,
+            "unique_clients": 1
+          },
+          {
+            "value": "learn",
+            "count": 4,
+            "unique_clients": 1
+          },
+          {
+            "value": "read",
+            "count": 4,
+            "unique_clients": 1
+          }
+        ],
+        "refundpolicy": [
+          {
+            "value": "contact",
+            "count": 4,
+            "unique_clients": 1
+          }
+        ],
+        "studentresources": [
+          {
+            "value": "explore",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "learn",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "read",
+            "count": 16,
+            "unique_clients": 1
+          }
+        ]
+      }
     },
     "rad": {
       "value_counts": {
