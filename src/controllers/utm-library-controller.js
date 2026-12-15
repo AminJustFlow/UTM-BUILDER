@@ -455,6 +455,11 @@ function renderHtml(view) {
             <div class="page-actions">
               <span class="badge"><strong class="num">${activeFilterCount}</strong> active filter${activeFilterCount === 1 ? "" : "s"}</span>
               <a class="btn" href="/new">${renderIcon("link")} New Link</a>
+              ${view.user?.role === "admin" ? `<a class="btn" id="review-utms" href="/utms/review">Review UTMs</a>
+                <script>try {
+                  const saved = sessionStorage.getItem("utm-review-${Number(view.user.id)}");
+                  if (saved) document.getElementById("review-utms").search = saved;
+                } catch {}</script>` : ""}
               <a class="btn" href="/imports">${renderIcon("download")} Import CSV</a>
               <a class="btn" href="${csvHref}">${renderIcon("download")} Download CSV</a>
               <a class="btn" href="${jsonHref}">${renderIcon("download")} Download JSON</a>

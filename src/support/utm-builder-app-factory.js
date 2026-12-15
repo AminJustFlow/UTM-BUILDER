@@ -1,4 +1,5 @@
 import fs from "node:fs";
+import { reviewReport } from "../controllers/utm-review.js";
 import path from "node:path";
 import baseConfig from "../../config/app.js";
 import rules from "../../config/rules.js";
@@ -291,6 +292,10 @@ export async function createUtmBuilderApplication(projectRoot) {
     router.add("GET", `/new/utm-intelligence/${route}.json`, protect((request) => utmBuilderController[handler](request)));
   }
   router.add("GET", "/utms", protect((request) => utmLibraryController.handleHtml(request)));
+  for (const suffix of ["", ".csv", "/print"]) {
+    router.add("GET", "/utms/review" + suffix, requireAdmin(request =>
+      reviewReport(request, suffix, utmLibraryService, rulesService)));
+  }
   router.add("GET", "/qr-assets/:fingerprint/:format", protect(async (request) => {
     const format = String(request.params.format ?? "").toLowerCase();
     const asset = await qrCodeService.readAsset(request.params.fingerprint, format);

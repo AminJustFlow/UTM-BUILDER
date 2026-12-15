@@ -17,9 +17,40 @@ import { ClientCampaignStandardsService } from "../src/services/client-campaign-
 import { ClientCampaignStandardsRepository } from "../src/repositories/client-campaign-standards-repository.js";
 import { FingerprintService } from "../src/services/fingerprint-service.js";
 import { UtmLibraryService } from "../src/services/utm-library-service.js";
+import { reviewReport } from "../src/controllers/utm-review.js";
+import assert from "node:assert/strict";
 import { RequestRepository } from "../src/repositories/request-repository.js";
 
 const bitlyUpdateCalls = [];
+
+{
+  const rows = Array.from({length: 55}, (_, index) => ({
+    id: index + 1, source_user_id: "user:2", source_user_name: "Teammate",
+    raw_payload: '{"source":"utm_csv_import"}', original_message: "LHC starter database | Home",
+    created_at: "2026-01-10T12:00:00Z", normalized_payload: '{"client":"lhc"}',
+    final_long_url: `https://example.org/review-${index}?utm_campaign=HomePage`
+  }));
+  rows[0].archived_at = "2026-02-01";
+  rows.push({ ...rows[1], id: 56, source_user_id: "user:1", source_user_name: "Editor",
+    original_message: "Edited", raw_payload: '{"source":"utm_library_admin_editor","original_request_id":1}',
+    created_at: "2026-02-01T12:00:00Z", final_long_url: "https://example.org/edited?utm_campaign=HomePage" });
+  rows.push({ ...rows[1], id: 57, source_user_id: "xlsx_import", original_message: "Legacy" });
+  rows.push({ ...rows[1], id: 58, raw_payload: "{}", original_message: "Unknown" });
+  const library = new UtmLibraryService({listReviewRows: async () => rows});
+  const review = async (query, suffix = ".csv") =>
+    (await reviewReport({user:{id:1,role:"admin"},query},suffix,library,new RulesService(rules))).body;
+  const filters = {origin:"generated",creator:"user:2",client:"lhc",campaign:"HomePage",from:"2026-01-10",to:"2026-01-10"};
+  const csv = await review(filters);
+  assert.equal(csv.split("\r\n").length,56);
+  assert.match(csv,/example.org\/edited/);
+  assert.doesNotMatch(csv,/Editor/);
+  assert.equal((await review(filters,"/print")).match(/<tbody>/g).length,55);
+  assert.equal((await review({...filters,page:2},"")).match(/<tbody>/g).length,5);
+  assert.equal((await review({})).split("\r\n").length,1);
+  assert.equal((await review({origin:"unknown"})).split("\r\n").length,2);
+  assert.equal((await review({origin:"imported",creator:"all"})).split("\r\n").length,2);
+  assert.equal((await review({origin:"imported"})).split("\r\n").length,1);
+}
 
 let campaignSettingsUpdateParams = null;
 const strictCampaignStandardsRepository = new ClientCampaignStandardsRepository({
@@ -1190,6 +1221,10 @@ try {
     body: new URLSearchParams({ username: "smokeuser", password: "smoke-user-pass-123" }).toString()
   });
   sessionCookie = cookieValue(governanceRegularLogin, "jf_app_session");
+  if ((await (await af("/utms")).text()).includes("Review UTMs")) throw new Error("Member sees review tools");
+  for (const route of ["/utms/review", "/utms/review.csv", "/utms/review/print"]) {
+    if ((await af(route + "?origin=all&creator=all")).status !== 403) throw new Error("Member access to " + route);
+  }
   const govCreateAttempt = await createWithConsistencyConfirmation({
       client: "gas",
       destination_url: `https://example.com/governance-smoke-${Date.now()}`,
@@ -1200,6 +1235,13 @@ try {
       utm_content: "ApprovalOnlyValue"
   });
   sessionCookie = adminCookieBeforeGovernance;
+  if (!(await (await af("/utms")).text()).includes("Review UTMs")) throw new Error("Missing admin review");
+  for (const route of ["/utms/review", "/utms/review.csv", "/utms/review/print"]) {
+    const response = await af(route + "?client=gas&campaign=Caregiver");
+    const report = await response.text();
+    if (!response.ok || !report.includes("governance-smoke-")) throw new Error("Missing member link in " + route + " " + response.status);
+    if ((await (await af(route + "?creator=me")).text()).includes("governance-smoke-")) throw new Error("Creator filter failed");
+  }
   const govCreateResponse = govCreateAttempt.response;
   const govCreated = govCreateAttempt.body;
   const govWarning = govCreateAttempt.firstBody.error?.consistency_warnings?.find((warning) => warning.type === "new_value" && warning.fields?.includes("content"));

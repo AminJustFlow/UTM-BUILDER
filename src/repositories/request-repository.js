@@ -1029,6 +1029,20 @@ export class RequestRepository {
     };
   }
 
+  async listReviewRows() {
+    // Archived versions supply attribution for edits. Only current links are displayed.
+    return this.database.allAsync(`
+      SELECT r.id, r.fingerprint, r.archived_at, r.created_at, r.status,
+             r.source_user_id, r.source_user_name, r.original_message, r.raw_payload,
+             CASE WHEN r.archived_at IS NULL THEN r.normalized_payload END AS normalized_payload,
+             r.final_long_url, COALESCE(NULLIF(g.short_url, ''), r.short_url) AS short_url
+      FROM requests r LEFT JOIN generated_links g ON g.fingerprint = r.fingerprint
+      WHERE r.status IN ('completed', 'completed_without_short_link', 'imported')
+        AND r.final_long_url IS NOT NULL
+      ORDER BY r.id
+    `, {});
+  }
+
   listConsistencyHistory() {
     return syncAll(this.database, `
       SELECT * FROM requests
