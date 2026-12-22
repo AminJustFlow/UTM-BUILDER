@@ -23,8 +23,8 @@
       },
       {
         "value": "aboutus",
-        "count": 196,
-        "unique_clients": 2
+        "count": 216,
+        "unique_clients": 3
       },
       {
         "value": "services",
@@ -42,14 +42,19 @@
         "unique_clients": 1
       },
       {
-        "value": "support",
+        "value": "homepage",
+        "count": 143,
+        "unique_clients": 8
+      },
+      {
+        "value": "members",
         "count": 140,
         "unique_clients": 1
       },
       {
-        "value": "homepage",
-        "count": 123,
-        "unique_clients": 7
+        "value": "support",
+        "count": 140,
+        "unique_clients": 1
       },
       {
         "value": "admissions",
@@ -172,7 +177,27 @@
         "unique_clients": 1
       },
       {
+        "value": "nlrbnews",
+        "count": 20,
+        "unique_clients": 1
+      },
+      {
+        "value": "photogallery",
+        "count": 20,
+        "unique_clients": 1
+      },
+      {
         "value": "reviews",
+        "count": 20,
+        "unique_clients": 1
+      },
+      {
+        "value": "upcomingevents",
+        "count": 20,
+        "unique_clients": 1
+      },
+      {
+        "value": "whatsnew",
         "count": 20,
         "unique_clients": 1
       },
@@ -187,6 +212,11 @@
         "unique_clients": 1
       },
       {
+        "value": "newsandpromos",
+        "count": 15,
+        "unique_clients": 1
+      },
+      {
         "value": "shop",
         "count": 15,
         "unique_clients": 1
@@ -194,11 +224,6 @@
       {
         "value": "searchunits",
         "count": 12,
-        "unique_clients": 1
-      },
-      {
-        "value": "newsandpromos",
-        "count": 9,
         "unique_clients": 1
       },
       {
@@ -215,28 +240,33 @@
     "source": [
       {
         "value": "facebook",
-        "count": 730,
-        "unique_clients": 8
+        "count": 783,
+        "unique_clients": 9
       },
       {
         "value": "instagram",
-        "count": 730,
-        "unique_clients": 8
+        "count": 783,
+        "unique_clients": 9
       },
       {
         "value": "linkedin",
-        "count": 730,
-        "unique_clients": 8
+        "count": 783,
+        "unique_clients": 9
       },
       {
         "value": "gmb",
-        "count": 728,
-        "unique_clients": 7
+        "count": 781,
+        "unique_clients": 9
       },
       {
         "value": "constantcontact",
-        "count": 556,
-        "unique_clients": 6
+        "count": 609,
+        "unique_clients": 7
+      },
+      {
+        "value": "x",
+        "count": 2,
+        "unique_clients": 1
       },
       {
         "value": "eventspostcard",
@@ -252,23 +282,18 @@
         "value": "twitter",
         "count": 1,
         "unique_clients": 1
-      },
-      {
-        "value": "x",
-        "count": 1,
-        "unique_clients": 1
       }
     ],
     "medium": [
       {
         "value": "social",
-        "count": 2920,
-        "unique_clients": 8
+        "count": 3133,
+        "unique_clients": 9
       },
       {
         "value": "email",
-        "count": 556,
-        "unique_clients": 6
+        "count": 609,
+        "unique_clients": 7
       },
       {
         "value": "qrcode",
@@ -279,8 +304,8 @@
     "term": [
       {
         "value": "landingpage",
-        "count": 755,
-        "unique_clients": 7
+        "count": 875,
+        "unique_clients": 8
       },
       {
         "value": "faqs",
@@ -383,6 +408,16 @@
         "unique_clients": 1
       },
       {
+        "value": "collettelemayscholarship",
+        "count": 20,
+        "unique_clients": 1
+      },
+      {
+        "value": "constitutionbylaws",
+        "count": 20,
+        "unique_clients": 1
+      },
+      {
         "value": "contact",
         "count": 20,
         "unique_clients": 1
@@ -414,6 +449,11 @@
       },
       {
         "value": "faq",
+        "count": 20,
+        "unique_clients": 1
+      },
+      {
+        "value": "findmyreps",
         "count": 20,
         "unique_clients": 1
       },
@@ -508,6 +548,16 @@
         "unique_clients": 1
       },
       {
+        "value": "membershipbenefits",
+        "count": 20,
+        "unique_clients": 1
+      },
+      {
+        "value": "memberupdates",
+        "count": 20,
+        "unique_clients": 1
+      },
+      {
         "value": "memorialservice",
         "count": 20,
         "unique_clients": 1
@@ -519,6 +569,11 @@
       },
       {
         "value": "newbaby",
+        "count": 20,
+        "unique_clients": 1
+      },
+      {
+        "value": "officersstaff",
         "count": 20,
         "unique_clients": 1
       },
@@ -549,6 +604,11 @@
       },
       {
         "value": "refundsreturns",
+        "count": 20,
+        "unique_clients": 1
+      },
+      {
+        "value": "registertovote",
         "count": 20,
         "unique_clients": 1
       },
@@ -1038,6 +1098,11 @@
         "unique_clients": 1
       },
       {
+        "value": "awards",
+        "count": 6,
+        "unique_clients": 1
+      },
+      {
         "value": "promos",
         "count": 5,
         "unique_clients": 1
@@ -1061,23 +1126,23 @@
     "content": [
       {
         "value": "learn",
-        "count": 883,
-        "unique_clients": 8
+        "count": 948,
+        "unique_clients": 9
       },
       {
         "value": "explore",
-        "count": 860,
-        "unique_clients": 7
+        "count": 925,
+        "unique_clients": 8
       },
       {
         "value": "read",
-        "count": 332,
+        "count": 338,
         "unique_clients": 7
       },
       {
         "value": "shop",
-        "count": 173,
-        "unique_clients": 3
+        "count": 238,
+        "unique_clients": 4
       },
       {
         "value": "visit",
@@ -1254,28 +1319,28 @@
     "aboutus": [
       {
         "value": "facebook",
-        "count": 44,
-        "unique_clients": 2
+        "count": 48,
+        "unique_clients": 3
       },
       {
         "value": "gmb",
-        "count": 44,
-        "unique_clients": 2
+        "count": 48,
+        "unique_clients": 3
       },
       {
         "value": "instagram",
-        "count": 44,
-        "unique_clients": 2
+        "count": 48,
+        "unique_clients": 3
       },
       {
         "value": "linkedin",
-        "count": 44,
-        "unique_clients": 2
+        "count": 48,
+        "unique_clients": 3
       },
       {
         "value": "constantcontact",
-        "count": 20,
-        "unique_clients": 1
+        "count": 24,
+        "unique_clients": 2
       }
     ],
     "admissions": [
@@ -1641,28 +1706,28 @@
     "homepage": [
       {
         "value": "facebook",
-        "count": 26,
-        "unique_clients": 7
+        "count": 30,
+        "unique_clients": 8
       },
       {
         "value": "gmb",
-        "count": 26,
-        "unique_clients": 7
+        "count": 30,
+        "unique_clients": 8
       },
       {
         "value": "instagram",
-        "count": 26,
-        "unique_clients": 7
+        "count": 30,
+        "unique_clients": 8
       },
       {
         "value": "linkedin",
-        "count": 26,
-        "unique_clients": 7
+        "count": 30,
+        "unique_clients": 8
       },
       {
         "value": "constantcontact",
-        "count": 18,
-        "unique_clients": 5
+        "count": 22,
+        "unique_clients": 6
       },
       {
         "value": "eventspostcard",
@@ -1751,6 +1816,33 @@
         "unique_clients": 1
       }
     ],
+    "members": [
+      {
+        "value": "constantcontact",
+        "count": 28,
+        "unique_clients": 1
+      },
+      {
+        "value": "facebook",
+        "count": 28,
+        "unique_clients": 1
+      },
+      {
+        "value": "gmb",
+        "count": 28,
+        "unique_clients": 1
+      },
+      {
+        "value": "instagram",
+        "count": 28,
+        "unique_clients": 1
+      },
+      {
+        "value": "linkedin",
+        "count": 28,
+        "unique_clients": 1
+      }
+    ],
     "mobilelinks": [
       {
         "value": "facebook",
@@ -1835,21 +1927,31 @@
     "newsandpromos": [
       {
         "value": "facebook",
-        "count": 2,
+        "count": 3,
         "unique_clients": 1
       },
       {
         "value": "instagram",
-        "count": 2,
+        "count": 3,
         "unique_clients": 1
       },
       {
         "value": "linkedin",
-        "count": 2,
+        "count": 3,
         "unique_clients": 1
       },
       {
         "value": "constantcontact",
+        "count": 2,
+        "unique_clients": 1
+      },
+      {
+        "value": "x",
+        "count": 2,
+        "unique_clients": 1
+      },
+      {
+        "value": "gmb",
         "count": 1,
         "unique_clients": 1
       },
@@ -1857,10 +1959,59 @@
         "value": "twitter",
         "count": 1,
         "unique_clients": 1
+      }
+    ],
+    "nlrbnews": [
+      {
+        "value": "constantcontact",
+        "count": 4,
+        "unique_clients": 1
       },
       {
-        "value": "x",
-        "count": 1,
+        "value": "facebook",
+        "count": 4,
+        "unique_clients": 1
+      },
+      {
+        "value": "gmb",
+        "count": 4,
+        "unique_clients": 1
+      },
+      {
+        "value": "instagram",
+        "count": 4,
+        "unique_clients": 1
+      },
+      {
+        "value": "linkedin",
+        "count": 4,
+        "unique_clients": 1
+      }
+    ],
+    "photogallery": [
+      {
+        "value": "constantcontact",
+        "count": 4,
+        "unique_clients": 1
+      },
+      {
+        "value": "facebook",
+        "count": 4,
+        "unique_clients": 1
+      },
+      {
+        "value": "gmb",
+        "count": 4,
+        "unique_clients": 1
+      },
+      {
+        "value": "instagram",
+        "count": 4,
+        "unique_clients": 1
+      },
+      {
+        "value": "linkedin",
+        "count": 4,
         "unique_clients": 1
       }
     ],
@@ -2195,6 +2346,33 @@
         "unique_clients": 1
       }
     ],
+    "upcomingevents": [
+      {
+        "value": "constantcontact",
+        "count": 4,
+        "unique_clients": 1
+      },
+      {
+        "value": "facebook",
+        "count": 4,
+        "unique_clients": 1
+      },
+      {
+        "value": "gmb",
+        "count": 4,
+        "unique_clients": 1
+      },
+      {
+        "value": "instagram",
+        "count": 4,
+        "unique_clients": 1
+      },
+      {
+        "value": "linkedin",
+        "count": 4,
+        "unique_clients": 1
+      }
+    ],
     "visit": [
       {
         "value": "constantcontact",
@@ -2275,6 +2453,33 @@
         "count": 12,
         "unique_clients": 1
       }
+    ],
+    "whatsnew": [
+      {
+        "value": "constantcontact",
+        "count": 4,
+        "unique_clients": 1
+      },
+      {
+        "value": "facebook",
+        "count": 4,
+        "unique_clients": 1
+      },
+      {
+        "value": "gmb",
+        "count": 4,
+        "unique_clients": 1
+      },
+      {
+        "value": "instagram",
+        "count": 4,
+        "unique_clients": 1
+      },
+      {
+        "value": "linkedin",
+        "count": 4,
+        "unique_clients": 1
+      }
     ]
   },
   "campaign_to_mediums": {
@@ -2305,13 +2510,13 @@
     "aboutus": [
       {
         "value": "social",
-        "count": 176,
-        "unique_clients": 2
+        "count": 192,
+        "unique_clients": 3
       },
       {
         "value": "email",
-        "count": 20,
-        "unique_clients": 1
+        "count": 24,
+        "unique_clients": 2
       }
     ],
     "admissions": [
@@ -2467,13 +2672,13 @@
     "homepage": [
       {
         "value": "social",
-        "count": 104,
-        "unique_clients": 7
+        "count": 120,
+        "unique_clients": 8
       },
       {
         "value": "email",
-        "count": 18,
-        "unique_clients": 5
+        "count": 22,
+        "unique_clients": 6
       },
       {
         "value": "qrcode",
@@ -2517,6 +2722,18 @@
         "unique_clients": 1
       }
     ],
+    "members": [
+      {
+        "value": "social",
+        "count": 112,
+        "unique_clients": 1
+      },
+      {
+        "value": "email",
+        "count": 28,
+        "unique_clients": 1
+      }
+    ],
     "mobilelinks": [
       {
         "value": "social",
@@ -2556,12 +2773,36 @@
     "newsandpromos": [
       {
         "value": "social",
-        "count": 8,
+        "count": 13,
         "unique_clients": 1
       },
       {
         "value": "email",
-        "count": 1,
+        "count": 2,
+        "unique_clients": 1
+      }
+    ],
+    "nlrbnews": [
+      {
+        "value": "social",
+        "count": 16,
+        "unique_clients": 1
+      },
+      {
+        "value": "email",
+        "count": 4,
+        "unique_clients": 1
+      }
+    ],
+    "photogallery": [
+      {
+        "value": "social",
+        "count": 16,
+        "unique_clients": 1
+      },
+      {
+        "value": "email",
+        "count": 4,
         "unique_clients": 1
       }
     ],
@@ -2701,6 +2942,18 @@
         "unique_clients": 1
       }
     ],
+    "upcomingevents": [
+      {
+        "value": "social",
+        "count": 16,
+        "unique_clients": 1
+      },
+      {
+        "value": "email",
+        "count": 4,
+        "unique_clients": 1
+      }
+    ],
     "visit": [
       {
         "value": "social",
@@ -2736,14 +2989,26 @@
         "count": 12,
         "unique_clients": 1
       }
+    ],
+    "whatsnew": [
+      {
+        "value": "social",
+        "count": 16,
+        "unique_clients": 1
+      },
+      {
+        "value": "email",
+        "count": 4,
+        "unique_clients": 1
+      }
     ]
   },
   "source_to_mediums": {
     "constantcontact": [
       {
         "value": "email",
-        "count": 556,
-        "unique_clients": 6
+        "count": 609,
+        "unique_clients": 7
       }
     ],
     "eventspostcard": [
@@ -2756,15 +3021,15 @@
     "facebook": [
       {
         "value": "social",
-        "count": 730,
-        "unique_clients": 8
+        "count": 783,
+        "unique_clients": 9
       }
     ],
     "gmb": [
       {
         "value": "social",
-        "count": 728,
-        "unique_clients": 7
+        "count": 781,
+        "unique_clients": 9
       }
     ],
     "gsaad": [
@@ -2777,15 +3042,15 @@
     "instagram": [
       {
         "value": "social",
-        "count": 730,
-        "unique_clients": 8
+        "count": 783,
+        "unique_clients": 9
       }
     ],
     "linkedin": [
       {
         "value": "social",
-        "count": 730,
-        "unique_clients": 8
+        "count": 783,
+        "unique_clients": 9
       }
     ],
     "twitter": [
@@ -2798,7 +3063,7 @@
     "x": [
       {
         "value": "social",
-        "count": 1,
+        "count": 2,
         "unique_clients": 1
       }
     ]
@@ -2911,8 +3176,8 @@
     "aboutus": [
       {
         "value": "landingpage",
-        "count": 36,
-        "unique_clients": 2
+        "count": 56,
+        "unique_clients": 3
       },
       {
         "value": "contact",
@@ -3298,8 +3563,8 @@
     "homepage": [
       {
         "value": "landingpage",
-        "count": 123,
-        "unique_clients": 7
+        "count": 143,
+        "unique_clients": 8
       }
     ],
     "houseplants": [
@@ -3398,6 +3663,43 @@
         "unique_clients": 1
       }
     ],
+    "members": [
+      {
+        "value": "collettelemayscholarship",
+        "count": 20,
+        "unique_clients": 1
+      },
+      {
+        "value": "constitutionbylaws",
+        "count": 20,
+        "unique_clients": 1
+      },
+      {
+        "value": "findmyreps",
+        "count": 20,
+        "unique_clients": 1
+      },
+      {
+        "value": "membershipbenefits",
+        "count": 20,
+        "unique_clients": 1
+      },
+      {
+        "value": "memberupdates",
+        "count": 20,
+        "unique_clients": 1
+      },
+      {
+        "value": "officersstaff",
+        "count": 20,
+        "unique_clients": 1
+      },
+      {
+        "value": "registertovote",
+        "count": 20,
+        "unique_clients": 1
+      }
+    ],
     "mobilelinks": [
       {
         "value": "landingpage",
@@ -3421,6 +3723,11 @@
     ],
     "newsandpromos": [
       {
+        "value": "awards",
+        "count": 6,
+        "unique_clients": 1
+      },
+      {
         "value": "promos",
         "count": 5,
         "unique_clients": 1
@@ -3428,6 +3735,20 @@
       {
         "value": "mediaandpress",
         "count": 4,
+        "unique_clients": 1
+      }
+    ],
+    "nlrbnews": [
+      {
+        "value": "landingpage",
+        "count": 20,
+        "unique_clients": 1
+      }
+    ],
+    "photogallery": [
+      {
+        "value": "landingpage",
+        "count": 20,
         "unique_clients": 1
       }
     ],
@@ -3732,6 +4053,13 @@
         "unique_clients": 1
       }
     ],
+    "upcomingevents": [
+      {
+        "value": "landingpage",
+        "count": 20,
+        "unique_clients": 1
+      }
+    ],
     "visit": [
       {
         "value": "areainformation",
@@ -3847,6 +4175,13 @@
         "count": 15,
         "unique_clients": 1
       }
+    ],
+    "whatsnew": [
+      {
+        "value": "landingpage",
+        "count": 20,
+        "unique_clients": 1
+      }
     ]
   },
   "campaign_to_contents": {
@@ -3902,18 +4237,23 @@
     "aboutus": [
       {
         "value": "explore",
-        "count": 49,
-        "unique_clients": 2
+        "count": 54,
+        "unique_clients": 3
       },
       {
         "value": "learn",
-        "count": 49,
-        "unique_clients": 2
+        "count": 54,
+        "unique_clients": 3
       },
       {
         "value": "read",
         "count": 45,
         "unique_clients": 2
+      },
+      {
+        "value": "shop",
+        "count": 5,
+        "unique_clients": 1
       },
       {
         "value": "meet",
@@ -4172,13 +4512,13 @@
     "homepage": [
       {
         "value": "explore",
-        "count": 33,
-        "unique_clients": 7
+        "count": 38,
+        "unique_clients": 8
       },
       {
         "value": "learn",
-        "count": 33,
-        "unique_clients": 7
+        "count": 38,
+        "unique_clients": 8
       },
       {
         "value": "read",
@@ -4187,8 +4527,8 @@
       },
       {
         "value": "shop",
-        "count": 5,
-        "unique_clients": 1
+        "count": 10,
+        "unique_clients": 2
       },
       {
         "value": "scan",
@@ -4242,6 +4582,23 @@
         "unique_clients": 1
       }
     ],
+    "members": [
+      {
+        "value": "explore",
+        "count": 35,
+        "unique_clients": 1
+      },
+      {
+        "value": "learn",
+        "count": 35,
+        "unique_clients": 1
+      },
+      {
+        "value": "shop",
+        "count": 35,
+        "unique_clients": 1
+      }
+    ],
     "mobilelinks": [
       {
         "value": "explore",
@@ -4286,12 +4643,46 @@
     "newsandpromos": [
       {
         "value": "read",
-        "count": 8,
+        "count": 14,
         "unique_clients": 1
       },
       {
         "value": "learn",
         "count": 1,
+        "unique_clients": 1
+      }
+    ],
+    "nlrbnews": [
+      {
+        "value": "explore",
+        "count": 5,
+        "unique_clients": 1
+      },
+      {
+        "value": "learn",
+        "count": 5,
+        "unique_clients": 1
+      },
+      {
+        "value": "shop",
+        "count": 5,
+        "unique_clients": 1
+      }
+    ],
+    "photogallery": [
+      {
+        "value": "explore",
+        "count": 5,
+        "unique_clients": 1
+      },
+      {
+        "value": "learn",
+        "count": 5,
+        "unique_clients": 1
+      },
+      {
+        "value": "shop",
+        "count": 5,
         "unique_clients": 1
       }
     ],
@@ -4526,6 +4917,23 @@
         "unique_clients": 1
       }
     ],
+    "upcomingevents": [
+      {
+        "value": "explore",
+        "count": 5,
+        "unique_clients": 1
+      },
+      {
+        "value": "learn",
+        "count": 5,
+        "unique_clients": 1
+      },
+      {
+        "value": "shop",
+        "count": 5,
+        "unique_clients": 1
+      }
+    ],
     "visit": [
       {
         "value": "explore",
@@ -4569,6 +4977,23 @@
       {
         "value": "learn",
         "count": 20,
+        "unique_clients": 1
+      }
+    ],
+    "whatsnew": [
+      {
+        "value": "explore",
+        "count": 5,
+        "unique_clients": 1
+      },
+      {
+        "value": "learn",
+        "count": 5,
+        "unique_clients": 1
+      },
+      {
+        "value": "shop",
+        "count": 5,
         "unique_clients": 1
       }
     ]
@@ -8139,6 +8564,661 @@
         ]
       }
     },
+    "ibe": {
+      "value_counts": {
+        "campaign": [
+          {
+            "value": "members",
+            "count": 140,
+            "unique_clients": 1
+          },
+          {
+            "value": "aboutus",
+            "count": 20,
+            "unique_clients": 1
+          },
+          {
+            "value": "homepage",
+            "count": 20,
+            "unique_clients": 1
+          },
+          {
+            "value": "nlrbnews",
+            "count": 20,
+            "unique_clients": 1
+          },
+          {
+            "value": "photogallery",
+            "count": 20,
+            "unique_clients": 1
+          },
+          {
+            "value": "upcomingevents",
+            "count": 20,
+            "unique_clients": 1
+          },
+          {
+            "value": "whatsnew",
+            "count": 20,
+            "unique_clients": 1
+          }
+        ],
+        "source": [
+          {
+            "value": "constantcontact",
+            "count": 52,
+            "unique_clients": 1
+          },
+          {
+            "value": "facebook",
+            "count": 52,
+            "unique_clients": 1
+          },
+          {
+            "value": "gmb",
+            "count": 52,
+            "unique_clients": 1
+          },
+          {
+            "value": "instagram",
+            "count": 52,
+            "unique_clients": 1
+          },
+          {
+            "value": "linkedin",
+            "count": 52,
+            "unique_clients": 1
+          }
+        ],
+        "medium": [
+          {
+            "value": "social",
+            "count": 208,
+            "unique_clients": 1
+          },
+          {
+            "value": "email",
+            "count": 52,
+            "unique_clients": 1
+          }
+        ],
+        "term": [
+          {
+            "value": "landingpage",
+            "count": 120,
+            "unique_clients": 1
+          },
+          {
+            "value": "collettelemayscholarship",
+            "count": 20,
+            "unique_clients": 1
+          },
+          {
+            "value": "constitutionbylaws",
+            "count": 20,
+            "unique_clients": 1
+          },
+          {
+            "value": "findmyreps",
+            "count": 20,
+            "unique_clients": 1
+          },
+          {
+            "value": "membershipbenefits",
+            "count": 20,
+            "unique_clients": 1
+          },
+          {
+            "value": "memberupdates",
+            "count": 20,
+            "unique_clients": 1
+          },
+          {
+            "value": "officersstaff",
+            "count": 20,
+            "unique_clients": 1
+          },
+          {
+            "value": "registertovote",
+            "count": 20,
+            "unique_clients": 1
+          }
+        ],
+        "content": [
+          {
+            "value": "explore",
+            "count": 65,
+            "unique_clients": 1
+          },
+          {
+            "value": "learn",
+            "count": 65,
+            "unique_clients": 1
+          },
+          {
+            "value": "shop",
+            "count": 65,
+            "unique_clients": 1
+          }
+        ]
+      },
+      "campaign_to_sources": {
+        "aboutus": [
+          {
+            "value": "constantcontact",
+            "count": 4,
+            "unique_clients": 1
+          },
+          {
+            "value": "facebook",
+            "count": 4,
+            "unique_clients": 1
+          },
+          {
+            "value": "gmb",
+            "count": 4,
+            "unique_clients": 1
+          },
+          {
+            "value": "instagram",
+            "count": 4,
+            "unique_clients": 1
+          },
+          {
+            "value": "linkedin",
+            "count": 4,
+            "unique_clients": 1
+          }
+        ],
+        "homepage": [
+          {
+            "value": "constantcontact",
+            "count": 4,
+            "unique_clients": 1
+          },
+          {
+            "value": "facebook",
+            "count": 4,
+            "unique_clients": 1
+          },
+          {
+            "value": "gmb",
+            "count": 4,
+            "unique_clients": 1
+          },
+          {
+            "value": "instagram",
+            "count": 4,
+            "unique_clients": 1
+          },
+          {
+            "value": "linkedin",
+            "count": 4,
+            "unique_clients": 1
+          }
+        ],
+        "members": [
+          {
+            "value": "constantcontact",
+            "count": 28,
+            "unique_clients": 1
+          },
+          {
+            "value": "facebook",
+            "count": 28,
+            "unique_clients": 1
+          },
+          {
+            "value": "gmb",
+            "count": 28,
+            "unique_clients": 1
+          },
+          {
+            "value": "instagram",
+            "count": 28,
+            "unique_clients": 1
+          },
+          {
+            "value": "linkedin",
+            "count": 28,
+            "unique_clients": 1
+          }
+        ],
+        "nlrbnews": [
+          {
+            "value": "constantcontact",
+            "count": 4,
+            "unique_clients": 1
+          },
+          {
+            "value": "facebook",
+            "count": 4,
+            "unique_clients": 1
+          },
+          {
+            "value": "gmb",
+            "count": 4,
+            "unique_clients": 1
+          },
+          {
+            "value": "instagram",
+            "count": 4,
+            "unique_clients": 1
+          },
+          {
+            "value": "linkedin",
+            "count": 4,
+            "unique_clients": 1
+          }
+        ],
+        "photogallery": [
+          {
+            "value": "constantcontact",
+            "count": 4,
+            "unique_clients": 1
+          },
+          {
+            "value": "facebook",
+            "count": 4,
+            "unique_clients": 1
+          },
+          {
+            "value": "gmb",
+            "count": 4,
+            "unique_clients": 1
+          },
+          {
+            "value": "instagram",
+            "count": 4,
+            "unique_clients": 1
+          },
+          {
+            "value": "linkedin",
+            "count": 4,
+            "unique_clients": 1
+          }
+        ],
+        "upcomingevents": [
+          {
+            "value": "constantcontact",
+            "count": 4,
+            "unique_clients": 1
+          },
+          {
+            "value": "facebook",
+            "count": 4,
+            "unique_clients": 1
+          },
+          {
+            "value": "gmb",
+            "count": 4,
+            "unique_clients": 1
+          },
+          {
+            "value": "instagram",
+            "count": 4,
+            "unique_clients": 1
+          },
+          {
+            "value": "linkedin",
+            "count": 4,
+            "unique_clients": 1
+          }
+        ],
+        "whatsnew": [
+          {
+            "value": "constantcontact",
+            "count": 4,
+            "unique_clients": 1
+          },
+          {
+            "value": "facebook",
+            "count": 4,
+            "unique_clients": 1
+          },
+          {
+            "value": "gmb",
+            "count": 4,
+            "unique_clients": 1
+          },
+          {
+            "value": "instagram",
+            "count": 4,
+            "unique_clients": 1
+          },
+          {
+            "value": "linkedin",
+            "count": 4,
+            "unique_clients": 1
+          }
+        ]
+      },
+      "campaign_to_mediums": {
+        "aboutus": [
+          {
+            "value": "social",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "email",
+            "count": 4,
+            "unique_clients": 1
+          }
+        ],
+        "homepage": [
+          {
+            "value": "social",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "email",
+            "count": 4,
+            "unique_clients": 1
+          }
+        ],
+        "members": [
+          {
+            "value": "social",
+            "count": 112,
+            "unique_clients": 1
+          },
+          {
+            "value": "email",
+            "count": 28,
+            "unique_clients": 1
+          }
+        ],
+        "nlrbnews": [
+          {
+            "value": "social",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "email",
+            "count": 4,
+            "unique_clients": 1
+          }
+        ],
+        "photogallery": [
+          {
+            "value": "social",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "email",
+            "count": 4,
+            "unique_clients": 1
+          }
+        ],
+        "upcomingevents": [
+          {
+            "value": "social",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "email",
+            "count": 4,
+            "unique_clients": 1
+          }
+        ],
+        "whatsnew": [
+          {
+            "value": "social",
+            "count": 16,
+            "unique_clients": 1
+          },
+          {
+            "value": "email",
+            "count": 4,
+            "unique_clients": 1
+          }
+        ]
+      },
+      "source_to_mediums": {
+        "constantcontact": [
+          {
+            "value": "email",
+            "count": 52,
+            "unique_clients": 1
+          }
+        ],
+        "facebook": [
+          {
+            "value": "social",
+            "count": 52,
+            "unique_clients": 1
+          }
+        ],
+        "gmb": [
+          {
+            "value": "social",
+            "count": 52,
+            "unique_clients": 1
+          }
+        ],
+        "instagram": [
+          {
+            "value": "social",
+            "count": 52,
+            "unique_clients": 1
+          }
+        ],
+        "linkedin": [
+          {
+            "value": "social",
+            "count": 52,
+            "unique_clients": 1
+          }
+        ]
+      },
+      "campaign_to_terms": {
+        "aboutus": [
+          {
+            "value": "landingpage",
+            "count": 20,
+            "unique_clients": 1
+          }
+        ],
+        "homepage": [
+          {
+            "value": "landingpage",
+            "count": 20,
+            "unique_clients": 1
+          }
+        ],
+        "members": [
+          {
+            "value": "collettelemayscholarship",
+            "count": 20,
+            "unique_clients": 1
+          },
+          {
+            "value": "constitutionbylaws",
+            "count": 20,
+            "unique_clients": 1
+          },
+          {
+            "value": "findmyreps",
+            "count": 20,
+            "unique_clients": 1
+          },
+          {
+            "value": "membershipbenefits",
+            "count": 20,
+            "unique_clients": 1
+          },
+          {
+            "value": "memberupdates",
+            "count": 20,
+            "unique_clients": 1
+          },
+          {
+            "value": "officersstaff",
+            "count": 20,
+            "unique_clients": 1
+          },
+          {
+            "value": "registertovote",
+            "count": 20,
+            "unique_clients": 1
+          }
+        ],
+        "nlrbnews": [
+          {
+            "value": "landingpage",
+            "count": 20,
+            "unique_clients": 1
+          }
+        ],
+        "photogallery": [
+          {
+            "value": "landingpage",
+            "count": 20,
+            "unique_clients": 1
+          }
+        ],
+        "upcomingevents": [
+          {
+            "value": "landingpage",
+            "count": 20,
+            "unique_clients": 1
+          }
+        ],
+        "whatsnew": [
+          {
+            "value": "landingpage",
+            "count": 20,
+            "unique_clients": 1
+          }
+        ]
+      },
+      "campaign_to_contents": {
+        "aboutus": [
+          {
+            "value": "explore",
+            "count": 5,
+            "unique_clients": 1
+          },
+          {
+            "value": "learn",
+            "count": 5,
+            "unique_clients": 1
+          },
+          {
+            "value": "shop",
+            "count": 5,
+            "unique_clients": 1
+          }
+        ],
+        "homepage": [
+          {
+            "value": "explore",
+            "count": 5,
+            "unique_clients": 1
+          },
+          {
+            "value": "learn",
+            "count": 5,
+            "unique_clients": 1
+          },
+          {
+            "value": "shop",
+            "count": 5,
+            "unique_clients": 1
+          }
+        ],
+        "members": [
+          {
+            "value": "explore",
+            "count": 35,
+            "unique_clients": 1
+          },
+          {
+            "value": "learn",
+            "count": 35,
+            "unique_clients": 1
+          },
+          {
+            "value": "shop",
+            "count": 35,
+            "unique_clients": 1
+          }
+        ],
+        "nlrbnews": [
+          {
+            "value": "explore",
+            "count": 5,
+            "unique_clients": 1
+          },
+          {
+            "value": "learn",
+            "count": 5,
+            "unique_clients": 1
+          },
+          {
+            "value": "shop",
+            "count": 5,
+            "unique_clients": 1
+          }
+        ],
+        "photogallery": [
+          {
+            "value": "explore",
+            "count": 5,
+            "unique_clients": 1
+          },
+          {
+            "value": "learn",
+            "count": 5,
+            "unique_clients": 1
+          },
+          {
+            "value": "shop",
+            "count": 5,
+            "unique_clients": 1
+          }
+        ],
+        "upcomingevents": [
+          {
+            "value": "explore",
+            "count": 5,
+            "unique_clients": 1
+          },
+          {
+            "value": "learn",
+            "count": 5,
+            "unique_clients": 1
+          },
+          {
+            "value": "shop",
+            "count": 5,
+            "unique_clients": 1
+          }
+        ],
+        "whatsnew": [
+          {
+            "value": "explore",
+            "count": 5,
+            "unique_clients": 1
+          },
+          {
+            "value": "learn",
+            "count": 5,
+            "unique_clients": 1
+          },
+          {
+            "value": "shop",
+            "count": 5,
+            "unique_clients": 1
+          }
+        ]
+      }
+    },
     "jf": {
       "value_counts": {
         "campaign": [
@@ -9070,28 +10150,38 @@
         "campaign": [
           {
             "value": "newsandpromos",
-            "count": 9,
+            "count": 15,
             "unique_clients": 1
           }
         ],
         "source": [
           {
             "value": "facebook",
-            "count": 2,
+            "count": 3,
             "unique_clients": 1
           },
           {
             "value": "instagram",
-            "count": 2,
+            "count": 3,
             "unique_clients": 1
           },
           {
             "value": "linkedin",
-            "count": 2,
+            "count": 3,
             "unique_clients": 1
           },
           {
             "value": "constantcontact",
+            "count": 2,
+            "unique_clients": 1
+          },
+          {
+            "value": "x",
+            "count": 2,
+            "unique_clients": 1
+          },
+          {
+            "value": "gmb",
             "count": 1,
             "unique_clients": 1
           },
@@ -9099,26 +10189,26 @@
             "value": "twitter",
             "count": 1,
             "unique_clients": 1
-          },
-          {
-            "value": "x",
-            "count": 1,
-            "unique_clients": 1
           }
         ],
         "medium": [
           {
             "value": "social",
-            "count": 8,
+            "count": 13,
             "unique_clients": 1
           },
           {
             "value": "email",
-            "count": 1,
+            "count": 2,
             "unique_clients": 1
           }
         ],
         "term": [
+          {
+            "value": "awards",
+            "count": 6,
+            "unique_clients": 1
+          },
           {
             "value": "promos",
             "count": 5,
@@ -9133,7 +10223,7 @@
         "content": [
           {
             "value": "read",
-            "count": 8,
+            "count": 14,
             "unique_clients": 1
           },
           {
@@ -9147,31 +10237,36 @@
         "newsandpromos": [
           {
             "value": "facebook",
-            "count": 2,
+            "count": 3,
             "unique_clients": 1
           },
           {
             "value": "instagram",
-            "count": 2,
+            "count": 3,
             "unique_clients": 1
           },
           {
             "value": "linkedin",
-            "count": 2,
+            "count": 3,
             "unique_clients": 1
           },
           {
             "value": "constantcontact",
+            "count": 2,
+            "unique_clients": 1
+          },
+          {
+            "value": "x",
+            "count": 2,
+            "unique_clients": 1
+          },
+          {
+            "value": "gmb",
             "count": 1,
             "unique_clients": 1
           },
           {
             "value": "twitter",
-            "count": 1,
-            "unique_clients": 1
-          },
-          {
-            "value": "x",
             "count": 1,
             "unique_clients": 1
           }
@@ -9181,12 +10276,12 @@
         "newsandpromos": [
           {
             "value": "social",
-            "count": 8,
+            "count": 13,
             "unique_clients": 1
           },
           {
             "value": "email",
-            "count": 1,
+            "count": 2,
             "unique_clients": 1
           }
         ]
@@ -9195,28 +10290,35 @@
         "constantcontact": [
           {
             "value": "email",
-            "count": 1,
+            "count": 2,
             "unique_clients": 1
           }
         ],
         "facebook": [
           {
             "value": "social",
-            "count": 2,
+            "count": 3,
+            "unique_clients": 1
+          }
+        ],
+        "gmb": [
+          {
+            "value": "social",
+            "count": 1,
             "unique_clients": 1
           }
         ],
         "instagram": [
           {
             "value": "social",
-            "count": 2,
+            "count": 3,
             "unique_clients": 1
           }
         ],
         "linkedin": [
           {
             "value": "social",
-            "count": 2,
+            "count": 3,
             "unique_clients": 1
           }
         ],
@@ -9230,13 +10332,18 @@
         "x": [
           {
             "value": "social",
-            "count": 1,
+            "count": 2,
             "unique_clients": 1
           }
         ]
       },
       "campaign_to_terms": {
         "newsandpromos": [
+          {
+            "value": "awards",
+            "count": 6,
+            "unique_clients": 1
+          },
           {
             "value": "promos",
             "count": 5,
@@ -9253,7 +10360,7 @@
         "newsandpromos": [
           {
             "value": "read",
-            "count": 8,
+            "count": 14,
             "unique_clients": 1
           },
           {

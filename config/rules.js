@@ -503,6 +503,39 @@ const manualClients = {
     domains: ["900degrees.com"],
     taxonomyKey: "900"
   },
+  ibe: {
+    displayName: "IBE",
+    aliases: ["ibe", "ibew2320", "ibew 2320", "ibew local 2320"],
+    domains: ["ibew2320.org"],
+    taxonomyKey: "ibe",
+    authoritativeTaxonomy: {
+      sources: ["Facebook", "GMB", "Instagram", "LinkedIn", "ConstantContact"],
+      mediums: ["Social", "Email"],
+      campaigns: ["HomePage", "WhatsNew", "NLRBNews", "UpcomingEvents", "PhotoGallery", "AboutUs", "Members", "MobileLinks"],
+      terms: ["LandingPage", "ConstitutionByLaws", "ColletteLemayScholarship", "OfficersStaff", "MembershipBenefits", "MemberUpdates", "FindMyReps", "RegisterToVote"],
+      contents: ["Shop", "Learn", "Explore", "Read", "Profile"],
+      combinations: []
+    },
+    guidance: {
+      summary: "Choose the campaign for the destination. Use Members for member resources and MobileLinks only for /links/.",
+      campaignProfiles: [
+        ["HomePage", "Use only for the IBEW Local 2320 homepage."],
+        ["WhatsNew", "Use for the What's New section."],
+        ["NLRBNews", "Use for the NLRB news feed."],
+        ["UpcomingEvents", "Use for the upcoming events calendar."],
+        ["PhotoGallery", "Use for the photo gallery."],
+        ["AboutUs", "Use for the About Us section."],
+        ["Members", "Use for member resources, benefits, scholarships, staff and voting pages."],
+        ["MobileLinks", "Use only for /links/ once published."]
+      ].map(([campaign, guideline]) => ({
+        campaign, guideline, priority: campaign === "MobileLinks" ? 3 : 1,
+        fields: {
+          term: { label: "Term - Page", help: campaign === "Members" ? "Use the approved member page name." : "Use LandingPage.", placeholder: campaign === "Members" ? "MembershipBenefits" : "LandingPage" },
+          content: { label: "Content - Message or CTA", help: campaign === "MobileLinks" ? "Use Read, Learn, Explore or leave blank. Use Profile for a social profile." : "Use Shop, Learn, Explore or leave blank.", placeholder: "Learn" }
+        }
+      }))
+    }
+  },
   lhc: {
     displayName: "LHC",
     aliases: ["lhc", "lna health careers", "lnahealthcareers"],

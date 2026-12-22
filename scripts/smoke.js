@@ -190,12 +190,16 @@ if (
   || approvedClientRowCount("cic") !== 756
   || approvedClientRowCount("fmb") !== 610
   || approvedClientRowCount("vth") !== 205
-  || approvedClientRowCount("rad") !== 9
+  || approvedClientRowCount("rad") !== 15
+  || !approvedDictionary.clients.rad.value_counts.term.some(entry => entry.value === "awards" && Number(entry.count) === 6)
+  || approvedClientRowCount("ibe") !== 260
+  || !approvedDictionary.clients.ibe.value_counts.campaign.some(entry => entry.value === "members" && Number(entry.count) === 140)
+  || approvedDictionary.clients.ibe.value_counts.source.length !== 5
   || approvedClientRowCount("lhc") !== 492
   || !approvedDictionary.clients.lhc.value_counts.campaign.some(entry => entry.value === "mobilelinks" && Number(entry.count) === 16)
   || approvedDictionary.clients.lhc.value_counts.source.length !== 4
   || approvedClientRowCount("aaa") !== 360
-  || Object.keys(approvedDictionary.clients ?? {}).sort().join(",") !== "aaa,cic,fmb,gas,jf,lhc,rad,sfg,vth"
+  || Object.keys(approvedDictionary.clients ?? {}).sort().join(",") !== "aaa,cic,fmb,gas,ibe,jf,lhc,rad,sfg,vth"
   || !approvedDictionary.clients.aaa.value_counts.campaign.some((entry) => entry.value === "sewagepumpserviceandinstallation")
   || !approvedDictionary.clients.aaa.value_counts.term.some((entry) => entry.value === "industrialcommercialpumpsales")
   || !approvedDictionary.clients.aaa.value_counts.content.some((entry) => entry.value === "explore")
@@ -373,6 +377,10 @@ if (
   || !vthProfiles.some((profile) => profile.campaign === "MetaAdCampaignName" && profile.source === "MetaAd" && profile.medium === "Social")
 ) {
   throw new Error("VTH authoritative taxonomy and guidance smoke test failed.");
+}
+const ibeProfiles = dictionaryOnlyRules.getClientGuidance("ibe").campaignProfiles;
+if (ibeProfiles.length !== 8 || !ibeProfiles.some(p => p.campaign === "MobileLinks" && p.priority === 3)) {
+  throw new Error("IBE campaign standards failed.");
 }
 const lhcProfiles = dictionaryOnlyRules.getClientGuidance("lhc").campaignProfiles;
 if (lhcProfiles.length !== 8 || !lhcProfiles.some(p => p.campaign === "MobileLinks" && p.priority === 3)) {
